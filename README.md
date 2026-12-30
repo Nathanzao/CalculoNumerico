@@ -51,18 +51,3 @@ gcc "DescobrirRaizPosFalsa- Exerc 1.c" -o descobrir_raiz_posicao_falsa -lm
 ```
 
 Os programas exibem o valor aproximado da raiz no terminal.
-
-## Estrutura do repositório
-
-```text
-Aula 2/
-Aula 3/
-Aula 4/
-Aula 5/
-Aula 6/
-Aula 8 (Comeco Conteudo P2)/
-Aula 9 e 10/
-Aula 11/
-Listas Pre-Prova/
-Listas Pre-Prova P2/
-```
